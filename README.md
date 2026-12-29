@@ -1,35 +1,57 @@
 # Big Buckz
 
-**[Get the Quest playtest](https://github.com/N0VALID/BigBuckz/releases)**
+**[Download the Quest playtest](https://github.com/N0VALID/BigBuckz/releases)** · Solo or two players · Meta Quest 2, 3, 3S and Pro
 
-Start at the garage workbench. Point your right controller at the terminal and squeeze the trigger. Open **Gear Shop**, select an item and turn it with the right stick. **Inspect** plays the item's animation. Your first $250 can buy a crowbar or a police radio. One successful run pays enough to try more gear.
+The garage is your starting point. Point the right controller at the terminal and squeeze the trigger. Select **Gear Shop** to browse weapons, tools and attachments, or **Outfit** to pick a jacket. Use the right stick to rotate the model and **Inspect** to see it in motion.
 
-![The Big Buckz workbench](garage.png)
-
-The first build focuses on the animated opening and the shop. Quickstop is the only playable job and still uses prototype scenery and characters. The APK targets Meta Quest 2, 3, 3S and Pro with Touch controllers. Physical headset testing is pending.
-
-| Gear | Price | Effect |
-| --- | ---: | --- |
-| Spark pistol | Included | Unlimited charge |
-| Crowbar | $200 | Opens the gold bonus case for another $280 |
-| Pulse SMG | $475 | Faster fire and double damage |
-| Police radio | $225 | Adds 20 seconds to the clock |
-| First aid kit | $350 | Adds 50 crew HP |
-
-Purchases and equipped gear save on the headset. Switch weapons or turn off a utility in the shop without paying again.
+![The Big Buckz garage with its animated title and inspection stand](garage.png)
 
 ## Quickstop
 
-Walk with the left stick. Use the right stick for snap turns. Squeeze the left grip near a marked case to collect it. The police arrive after 90 seconds or as soon as you have two cases. Fire with the right trigger. Look at your left wrist to see time, health and loot. Head back to the red car to bank your cash. B abandons the current run.
+Take any two cases and reach the red car to bank your haul. You can take the third case too. **Loot never triggers an alarm.** A patrol crosses the forecourt. If an officer spots either player or the 90-second timer expires, the crew sees **Police Alerted**. The approaching siren gets louder over eight seconds before backup arrives.
+
+| Quest control | Action |
+| --- | --- |
+| Left stick | Walk |
+| Right stick | Snap turn or rotate an item in the garage |
+| Left grip | Take a nearby case |
+| Right trigger | Select or fire |
+| Left wrist | Check time, health and loot |
+| B | Go back or abandon a job |
+
+## Garage prices
+
+A new profile starts with **$180** and a compact pistol. The two cash cases pay $110 each. The locked gold case adds $160. A full run pays $380, or $456 with a cash bag. A failed run pays nothing. The balance, purchases, outfit and equipped gear save on the headset.
+
+| Equipment | Price | Effect |
+| --- | ---: | --- |
+| Compact pistol | Included | Two hits per officer |
+| Pulse SMG | $400 | Rapid fire |
+| Comet | $600 | One hit with slower recovery |
+| Kestrel | $850 | One hit with faster recovery |
+| Police radio | $140 | Adds 20 seconds |
+| Crowbar | $180 | Opens the gold case |
+| Runners | $280 | Move 12% faster |
+| First aid kit | $320 | Adds 50 crew HP |
+| Cash bag | $480 | Adds 20% to the payout |
+| Beam lamp | $90 | Illuminates the area in front of you |
+| Echo sight | $180 | Expands aim assist by 30% |
+| Flux cell | $260 | Reduces shot recovery time by 15% |
+
+Choose a weapon, then open **Attachments**. Each attachment is a one-time purchase. Fit or remove it separately on each weapon. You can use all three together.
 
 ## Two players
 
-Choose **Crew → Create Room**. Give the 12-character code to one friend. They choose **Crew → Enter Code** and the host starts the job after both players connect. Both players must reach the car. Both keep the payout.
+Both players need v0.2.0. Choose **Crew → Create Room** and give the 12-character code to one friend. They choose **Crew → Enter Code**. The host starts the job after both players connect. You share crew health, the timer and loot. Each player keeps their own weapon and attachments. Both must reach the car and both receive the full payout.
 
-Online rooms use the public EMQX test broker. The game encrypts room messages using the invite code. The broker can see connection details and traffic timing. Room availability and latency can vary. Solo runs work offline.
+Rooms use the public EMQX test broker. The game encrypts room messages using the invite code. The broker can see connection details and traffic timing. Availability and latency can vary. Solo runs work offline.
 
-## Updates
+## Installing updates
 
-The game checks this repository's public releases at startup. If a newer version includes a Quest APK, you can open its release page or choose **Later**. Installation is manual.
+If you have v0.1.0, open the new release and install **BigBuckz.apk** over your existing copy. Keep the app installed to preserve progress.
 
-Built with [Godot](https://godotengine.org/license/) and [Godot OpenXR Vendors](https://github.com/GodotVR/godot_openxr_vendors). The garage uses [Poly Haven](https://polyhaven.com/license) CC0 props, textures and lighting. Barlow Condensed and IBM Plex Mono are available under the SIL Open Font License.
+From v0.2.0 onward, the game checks for new releases at startup. **Update** downloads the APK and verifies its release digest, package name, version and signing certificate. Quest asks for confirmation before installation. If the installer doesn't open, look in **Files → Downloads** for the versioned APK. Choose **Later** to keep playing. The exact installation options depend on the headset's software and permissions.
+
+This is a playtest. Headset performance, controller alignment and the Android installation prompt still need verification on a physical Quest.
+
+Built with [Godot](https://godotengine.org/license/) and [Godot OpenXR Vendors](https://github.com/GodotVR/godot_openxr_vendors). Includes [Poly Haven](https://polyhaven.com/license) CC0 models and materials. Barlow Condensed and IBM Plex Mono use the SIL Open Font License.
