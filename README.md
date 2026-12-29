@@ -8,20 +8,27 @@ The garage is your starting point. Point the right controller at the terminal an
 
 ## Quickstop
 
-Take any two cases and reach the red car to bank your haul. You can take the third case too. **Loot never triggers an alarm.** A patrol crosses the forecourt. If an officer spots either player or the 90-second timer expires, the crew sees **Police Alerted**. The approaching siren gets louder over eight seconds before backup arrives.
+1. **Open the register.** Step behind the checkout counter and face the till. Reach toward it with your left controller and hold the left grip until the drawer opens. Releasing early cancels the pry. The basic bar is included.
+2. **Stow the cash.** Reach into the open drawer and hold the right grip. Your weapon is put away and a duffel swings up into your left hand. Move the bundle over the opening and release the right grip. If you miss, the bundle stays in your hand. The payout changes only when the money goes inside.
+3. **Explore the staff office.** Use the left grip to search each desk drawer. A new four-digit code appears on a note in the till, in either drawer or on the desktop. Read a desktop note with the left grip. Both players can see a discovered code on their wrists.
+4. **Try the safe.** Aim the right controller at the physical keypad and press the trigger for each digit. The fourth digit submits the code. Use the arrow to erase a digit or C to clear. Once the door opens, move the cash into your bag.
+5. **Return to the red car.** Stowing the register cash unlocks the getaway. The office is optional. Both crew members must reach the car together.
+
+**Loot never triggers an alarm.** A patrol crosses the forecourt. If an officer spots either player or the 90-second timer expires, the crew sees **Police Alerted**. The approaching siren gets louder over eight seconds before backup arrives.
 
 | Quest control | Action |
 | --- | --- |
 | Left stick | Walk |
 | Right stick | Snap turn or rotate an item in the garage |
-| Left grip | Take a nearby case |
-| Right trigger | Select or fire |
-| Left wrist | Check time, health and loot |
+| Left grip | Hold to pry, search or read |
+| Right grip | Take cash and release it over the duffel |
+| Right trigger | Select, press a keypad button or fire |
+| Left wrist | Check time, health, cash and a discovered code |
 | B | Go back or abandon a job |
 
 ## Garage prices
 
-A new profile starts with **$180** and a compact pistol. The two cash cases pay $110 each. The locked gold case adds $160. A full run pays $380, or $456 with a cash bag. A failed run pays nothing. The balance, purchases, outfit and equipped gear save on the headset.
+A new profile starts with **$180** and a compact pistol. The register pays $170. Each desk drawer holds $25 and the safe adds $160. A full run pays $380, or $456 with the large duffel. A failed run pays nothing. The balance, purchases, outfit and equipped gear save on the headset.
 
 | Equipment | Price | Effect |
 | --- | ---: | --- |
@@ -30,10 +37,10 @@ A new profile starts with **$180** and a compact pistol. The two cash cases pay 
 | Comet | $600 | One hit with slower recovery |
 | Kestrel | $850 | One hit with faster recovery |
 | Police radio | $140 | Adds 20 seconds |
-| Crowbar | $180 | Opens the gold case |
+| Crowbar | $180 | Halves the register hold from 2.5 to 1.25 seconds |
 | Runners | $280 | Move 12% faster |
 | First aid kit | $320 | Adds 50 crew HP |
-| Cash bag | $480 | Adds 20% to the payout |
+| Large duffel | $480 | Adds 20% to the payout |
 | Beam lamp | $90 | Illuminates the area in front of you |
 | Echo sight | $180 | Expands aim assist by 30% |
 | Flux cell | $260 | Reduces shot recovery time by 15% |
@@ -42,7 +49,7 @@ Choose a weapon, then open **Attachments**. Each attachment is a one-time purcha
 
 ## Two players
 
-Both players need v0.2.0. Choose **Crew → Create Room** and give the 12-character code to one friend. They choose **Crew → Enter Code**. The host starts the job after both players connect. You share crew health, the timer and loot. Each player keeps their own weapon and attachments. Both must reach the car and both receive the full payout.
+Both players need v0.3.0. Choose **Crew → Create Room** and give the 12-character code to one friend. They choose **Crew → Enter Code**. The host starts the job after both players connect. You share crew health, the timer and loot. Each player keeps their own weapon and attachments. You can see one another’s arm movements, gloves, bundles and bags. A cash bundle can only be picked up once. Both must reach the car and both receive the full payout.
 
 Rooms use the public EMQX test broker. The game encrypts room messages using the invite code. The broker can see connection details and traffic timing. Availability and latency can vary. Solo runs work offline.
 
