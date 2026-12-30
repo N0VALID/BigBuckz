@@ -2,15 +2,27 @@
 
 **[Download the Quest playtest](https://github.com/N0VALID/BigBuckz/releases)** · Solo or two players · Meta Quest 2, 3, 3S and Pro
 
-Choose **Play** on the garage terminal, select a map and difficulty, then choose **Start Job**. The loading screen shows progress. The clock starts when you arrive. Your time, health, payout and discovered code appear at the upper left.
+Point at **Tap to Start** on the garage monitor and squeeze the right trigger. Choose **Play**, select a map and difficulty, then choose **Start Job**. The loading screen shows progress. The clock starts when you arrive. Your time, health, payout and discovered code appear at the upper left.
 
-![The Big Buckz garage with its animated title and inspection stand](garage.png)
+![The garage computer showing Quickstop and a compact pistol on the workbench](garage.png)
 
 | Difficulty | Quickstop | Crown Pawn | Payout |
 | --- | ---: | ---: | ---: |
 | Relaxed | 120 seconds | 105 seconds | 90% |
 | Standard | 90 seconds | 75 seconds | 100% |
 | Expert | 70 seconds | 55 seconds | 125% |
+
+## Equipment wheel
+
+Tap **A** to open the wheel. Tilt the right stick toward a slot and release the stick to equip it. You can also hold **A**, point the left stick and release **A**, or point the controller at a slot and squeeze the trigger. **B** cancels. The clock keeps running.
+
+| Direction | Selection |
+| --- | --- |
+| Up | Empty hands |
+| Left | Crowbar in your left hand |
+| Right | Your current Gear Shop weapon in your right hand |
+
+Every player starts with a basic crowbar. The shop upgrade shortens each pry. Stow any carried loot before opening the wheel. Passive gear works automatically.
 
 ## Quest controls
 
@@ -21,24 +33,26 @@ Choose **Play** on the garage terminal, select a map and difficulty, then choose
 | Left grip | Pry, search, read a note or hold the Quickstop clerk |
 | Right grip | Pick up loot, then release over the duffel |
 | Right trigger | Select, press a keypad button or fire a drawn weapon |
-| A | Draw or holster |
-| B | Go back or open the leave confirmation |
+| A | Open the equipment wheel |
+| B | Cancel the wheel, go back or open the leave confirmation |
+
+From the garage home screen, choose **Standby** or press **B** to return to the animated logo. Tap the monitor again whenever you return to the garage, including after a job.
 
 **Keep Playing** or a second press of B closes the confirmation. A solo game pauses while you decide. In co-op the clock keeps running. Choosing **Leave Job** ends the session for both players and forfeits the current payout.
 
 ## Quickstop
 
-1. Step behind the checkout and reach toward the register with your left controller. Hold the left grip and follow the **Press Down** and **Lift Up** prompts three times. Releasing early cancels the pry. A basic bar is included.
+1. Select **Crowbar** on the wheel. Step behind the checkout and reach toward the register with your left controller. Hold the left grip and follow the **Press Down** and **Lift Up** prompts three times. Releasing early cancels the pry.
 2. Reach into the open drawer with your right hand and hold the right grip. The duffel swings up on your left. Release the bundle over the opening. A missed drop stays in your hand. Money counts only when it lands inside.
-3. Explore the staff office. Search the desk drawers with the left grip. The four-digit code can be in the till, in either drawer, on the desktop, on the bulletin board, on the filing cabinet or beside the closing checklist. Use the left grip to read a loose note. A discovered code is shared with your teammate.
+3. Explore the staff office. Search the desk drawers with the left grip. The four-digit code can be in the till, in either drawer, on the desktop, on the bulletin board, on the filing cabinet or beside the closing checklist. **You can enter a code you saw without touching the yellow note.** Using the left grip on a loose note saves the code for both players.
 4. Point at the safe keypad and use the trigger to enter the code. The fourth digit submits it. The arrow erases one digit and C clears the entry. Move the cash into the bag.
 5. Once the register cash is stowed, you can leave in the red car. The office is optional.
 
-The clerk has a hold and release interaction. Hold the left grip when the clerk prompt appears. Officers facing the player holding the clerk stop dealing damage while the player looks toward them. Turning away ends that protection.
+The clerk has a hold and release interaction. Select **Hands** and hold the left grip when the clerk prompt appears. Officers facing the player holding the clerk stop dealing damage while the player looks toward them. Turning away ends that protection.
 
 ## Crown Pawn
 
-Two armed clerks watch the cases. They react if they see a drawn weapon or theft. The register stays guarded until both clerks are down. Stowing any one display item unlocks the getaway, so you can finish without the till.
+Crown Pawn still requires finding the safe note before using the keypad. Two armed clerks watch the cases. They react if they see a drawn weapon or theft. The register stays guarded until both clerks are down. Stowing any one display item unlocks the getaway, so you can finish without the till.
 
 Point at a collectible or exposed cash to see the green price, including bonuses. At Standard difficulty the mixtape pays $8, pocket game $35, headphones $45, film camera $125, gold watch $260 and ruby ring $500. Your teammate sees what you carry and which displays are empty.
 
@@ -69,7 +83,7 @@ Choose a weapon, then open **Attachments**. Each attachment is a one-time purcha
 
 ## Two players
 
-Both players need v0.4.0. Choose **Crew → Create Room** and give the 12-character code to one friend. They choose **Crew → Enter Code**. The host starts the job after both players connect. You share crew health, the timer and loot. Each player keeps their own weapon and attachments. You can see one another’s arm movements, gloves, bundles and bags. Each item can only be picked up once. Both must reach the car and both receive the full payout.
+Both players need v0.5.0. Choose **Crew → Create Room** and give the 12-character code to one friend. They choose **Crew → Enter Code**. The host starts the job after both players connect. You share crew health, the timer and loot. Each player keeps their own weapon and attachments. You can see one another’s arm movements, gloves, bundles and bags. Each item can only be picked up once. Both must reach the car and both receive the full payout.
 
 Rooms use the public EMQX test broker. The game encrypts room messages using the invite code. The broker can see connection details and traffic timing. Availability and latency can vary. Solo runs work offline.
 
