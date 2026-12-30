@@ -1,0 +1,53 @@
+name: Report a playtest bug
+description: Tell us what went wrong in Big Buckz on your Quest.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Leave out room codes, account details and personal information. Check screenshots and clips before uploading.
+  - type: dropdown
+    id: headset
+    attributes:
+      label: Which headset were you using?
+      options:
+        - Quest 2
+        - Quest 3
+        - Quest 3S
+        - Quest Pro
+        - Other or unsure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: If you know it, enter the version from the release you installed.
+      placeholder: v0.6.0
+  - type: dropdown
+    id: session
+    attributes:
+      label: How were you playing?
+      options:
+        - Solo
+        - Co-op host
+        - Co-op guest
+        - Before joining a game
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do just before the problem?
+      description: Include the map or menu, the controls you used and how often it happens.
+      placeholder: On Willow Lane, I opened a desk drawer with my left grip, then tried to take a bill with my right hand.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+      description: If you were in co-op, mention any difference between what each player saw.
+    validations:
+      required: true

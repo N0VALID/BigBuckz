@@ -1,0 +1,35 @@
+name: Share feedback or an idea
+description: Suggest a change or tell us about a moment that worked well.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This post is public.** Keep room codes, account details and personal information out of your post and attachments.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is your feedback about?
+      options:
+        - Maps and objectives
+        - VR controls and comfort
+        - Co-op
+        - Gear, outfits and the garage
+        - Difficulty and rewards
+        - Graphics, animation and sound
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What stood out, or what would you change?
+      description: A specific moment from a run can help explain your idea.
+      placeholder: I liked sharing the getaway in co-op. I’d love to see how much each of us bagged on the final report.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Any details about your playtest?
+      description: Include your headset, the map, the difficulty or whether you played with a friend if it helps explain your feedback.
