@@ -5,13 +5,25 @@
 
 # Big Buckz · VR heists for Meta Quest
 
-**[Download the Quest APK](https://github.com/N0VALID/BigBuckz/releases/download/v0.7.0/BigBuckz.apk)** · [Gameplay clip, 31 seconds](https://github.com/N0VALID/BigBuckz/raw/refs/heads/main/docs/media/willow-lane.mp4) · [Release notes](https://github.com/N0VALID/BigBuckz/releases/tag/v0.7.0) · [Player guide](docs/player-guide.md) · [Help](docs/SUPPORT.md)
+**[Download the Quest APK](https://github.com/N0VALID/BigBuckz/releases/download/v0.8.0/BigBuckz.apk)** · [Gameplay clip, 31 seconds](https://github.com/N0VALID/BigBuckz/raw/refs/heads/main/docs/media/willow-lane.mp4) · [Release notes](https://github.com/N0VALID/BigBuckz/releases/tag/v0.8.0) · [Player guide](docs/player-guide.md) · [Help](docs/SUPPORT.md)
 
 Your partner’s at the car. You’ve got twelve seconds left. The safe just clicked open. How many bundles can you get into the bag?
 
 **Big Buckz** is a VR heist game for **Meta Quest 2, 3, 3S and Pro**. Play solo offline or invite up to three friends for **four-player online co-op**. Pull a drawer open with either hand, grab a bill and watch the duffel swing into your other hand. Only what lands in the bag counts. Everyone has to make it back to the host’s car.
 
+## [New job · Mercer Bank](docs/player-guide.md#mercer-bank)
+
+[![Mercer Mutual branch at night](docs/media/mercer.webp)](https://github.com/N0VALID/BigBuckz/raw/refs/heads/main/docs/media/mercer-bank.mp4)
+
+[Watch the vault open · 12-second in-game preview](https://github.com/N0VALID/BigBuckz/raw/refs/heads/main/docs/media/mercer-bank.mp4)
+
+The brass wheel turns. The door rolls aside. Do you have time for all four pieces? Two get you to the car. The watch, gold, folio, cash and both teller envelopes together pay **$4,320** on Standard.
+
+**75 seconds** · Bring one ski mask per player and one dynamite purchase for the crew. Choose the missing item on the job screen to see its price. Both purchases carry over between runs.
+
 ## Pick a job
+
+Each of the four original locations has four floor plans. The host rolls the layout for everyone. A return trip changes the route, even if you play the same job twice in a row.
 
 | [01 · Quickstop](docs/player-guide.md#quickstop) | [02 · Crown Pawn](docs/player-guide.md#crown-pawn) |
 | --- | --- |
@@ -25,13 +37,13 @@ Times and prices are for **Standard** difficulty. Choose **Relaxed** for a longe
 
 ## Start a playtest
 
-1. **Install** [BigBuckz.apk from Releases](https://github.com/N0VALID/BigBuckz/releases) using your usual Quest sideloading setup. The current playtest is **v0.7.0 · Glass Court**. If you’re updating, install over your existing copy to keep your gear.
+1. **Install** [BigBuckz.apk from Releases](https://github.com/N0VALID/BigBuckz/releases) using your usual Quest sideloading setup. The current playtest is **v0.8.0 · Mercer Bank**. If you’re updating, install over your existing copy to keep your gear.
 2. **Go solo** by pointing at the garage monitor and squeezing the right trigger. Choose **Play → Quickstop → Relaxed → Start Job** for a first run.
 3. **Playing together?** Before starting a job, open **Crew → Create Room**. Share the 12-character code privately with up to three friends. They choose **Crew → Enter Code**. Use the same game version on every headset.
 
 Each job starts with a short preview. Press either trigger to vote to skip. The clock starts once the preview ends.
 
-Tap **A** for the equipment wheel, tilt a stick and let it return to center. **B** cancels or opens the leave prompt. [All Quest controls](docs/player-guide.md#quest-controls) · [Gear and prices](docs/player-guide.md#garage-prices) · [Co-op and the room relay](docs/player-guide.md#online-crew) · [Updates](docs/player-guide.md#installing-updates)
+Squeeze a grip by your hip for a pistol or reach over your shoulder for a long gun. To use the wheel, hold **A**, flick either hand and release **A**. You can also tap **A** and use either stick. **B** cancels or opens the leave prompt. [All Quest controls](docs/player-guide.md#quest-controls) · [Gear and prices](docs/player-guide.md#garage-prices) · [Co-op and the room relay](docs/player-guide.md#online-crew) · [Updates](docs/player-guide.md#installing-updates)
 
 ## Help shape the next build
 
