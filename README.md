@@ -5,28 +5,33 @@
 
 # Big Buckz · VR heists for Meta Quest
 
-**[Download the Quest APK](https://github.com/N0VALID/BigBuckz/releases/download/v0.6.0/BigBuckz.apk)** · [Gameplay clip, 31 seconds](https://github.com/N0VALID/BigBuckz/raw/refs/heads/main/docs/media/willow-lane.mp4) · [Release notes](https://github.com/N0VALID/BigBuckz/releases/tag/v0.6.0) · [Player guide](docs/player-guide.md) · [Help](docs/SUPPORT.md)
+**[Download the Quest APK](https://github.com/N0VALID/BigBuckz/releases/download/v0.7.0/BigBuckz.apk)** · [Gameplay clip, 31 seconds](https://github.com/N0VALID/BigBuckz/raw/refs/heads/main/docs/media/willow-lane.mp4) · [Release notes](https://github.com/N0VALID/BigBuckz/releases/tag/v0.7.0) · [Player guide](docs/player-guide.md) · [Help](docs/SUPPORT.md)
 
 Your partner’s at the car. You’ve got twelve seconds left. The safe just clicked open. How many bundles can you get into the bag?
 
-**Big Buckz** is a VR heist game for **Meta Quest 2, 3, 3S and Pro**. Play solo offline or bring a friend in **two-player online co-op**. Pull a drawer open with either hand, grab a bill and watch the duffel swing into your other hand. Only what lands in the bag counts. Both players have to make it back to the car.
+**Big Buckz** is a VR heist game for **Meta Quest 2, 3, 3S and Pro**. Play solo offline or invite up to three friends for **four-player online co-op**. Pull a drawer open with either hand, grab a bill and watch the duffel swing into your other hand. Only what lands in the bag counts. Everyone has to make it back to the host’s car.
 
 ## Pick a job
 
-| [01 · Quickstop](docs/player-guide.md#quickstop) | [02 · Crown Pawn](docs/player-guide.md#crown-pawn) | [03 · Willow Lane](docs/player-guide.md#willow-lane) |
-| --- | --- | --- |
-| ![Quickstop gas station at night](docs/media/quickstop.webp) | ![Display cases and record bins in Crown Pawn](docs/media/crown-pawn.webp) | ![Willow Lane living room and hallway](docs/media/willow-lane.webp) |
-| **90 seconds** · Start here. Bag a bill from the till. Stay for the office safe if there’s time. | **75 seconds** · A mixtape pays $8. A ruby ring pays $500. Two clerks watch the cases. | **80 seconds** · Find two valuables. The doors and who’s home change each visit. |
+| [01 · Quickstop](docs/player-guide.md#quickstop) | [02 · Crown Pawn](docs/player-guide.md#crown-pawn) |
+| --- | --- |
+| ![Quickstop gas station at night](docs/media/quickstop.webp) | ![Display cases and record bins in Crown Pawn](docs/media/crown-pawn.webp) |
+| **90 seconds** · Start here. Bag a bill from the till. Stay for the office safe if there’s time. | **75 seconds** · A mixtape pays $8. A ruby ring pays $500. Two clerks watch the cases. |
+| **[03 · Willow Lane](docs/player-guide.md#willow-lane)** | **[04 · Glass Court](docs/player-guide.md#glass-court)** |
+| ![Willow Lane living room and hallway](docs/media/willow-lane.webp) | ![Night courtyard and copper maple in Glass Court](docs/media/glass-court.webp) |
+| **80 seconds** · Find two valuables. The doors and who’s home change each visit. | **70 seconds** · Find three valuables around the courtyard. Cameras can wake the residents. Take a second look at the bedroom mirror. |
 
-Times and prices are for **Standard** difficulty. Choose **Relaxed** for a longer clock or **Expert** for a bigger payout. Earn Gold by hitting the take target and escaping without an alarm.
+Times and prices are for **Standard** difficulty. Choose **Relaxed** for a longer clock or **Expert** for a bigger payout. [Earn five stars](docs/player-guide.md#the-getaway) on Glass Court to unlock the minigun in the shop.
 
 ## Start a playtest
 
-1. **Install** [BigBuckz.apk from Releases](https://github.com/N0VALID/BigBuckz/releases) using your usual Quest sideloading setup. The current playtest is **v0.6.0 · Willow Lane**. If you’re updating, install over your existing copy to keep your gear.
+1. **Install** [BigBuckz.apk from Releases](https://github.com/N0VALID/BigBuckz/releases) using your usual Quest sideloading setup. The current playtest is **v0.7.0 · Glass Court**. If you’re updating, install over your existing copy to keep your gear.
 2. **Go solo** by pointing at the garage monitor and squeezing the right trigger. Choose **Play → Quickstop → Relaxed → Start Job** for a first run.
-3. **Playing together?** Before starting a job, open **Crew → Create Room**. Give your friend the 12-character code privately. They choose **Crew → Enter Code**. Use the same game version on both headsets.
+3. **Playing together?** Before starting a job, open **Crew → Create Room**. Share the 12-character code privately with up to three friends. They choose **Crew → Enter Code**. Use the same game version on every headset.
 
-Tap **A** for the equipment wheel, tilt a stick and let it return to center. **B** cancels or opens the leave prompt. [All Quest controls](docs/player-guide.md#quest-controls) · [Gear and prices](docs/player-guide.md#garage-prices) · [Co-op and the room relay](docs/player-guide.md#two-players) · [Updates](docs/player-guide.md#installing-updates)
+Each job starts with a short preview. Press either trigger to vote to skip. The clock starts once the preview ends.
+
+Tap **A** for the equipment wheel, tilt a stick and let it return to center. **B** cancels or opens the leave prompt. [All Quest controls](docs/player-guide.md#quest-controls) · [Gear and prices](docs/player-guide.md#garage-prices) · [Co-op and the room relay](docs/player-guide.md#online-crew) · [Updates](docs/player-guide.md#installing-updates)
 
 ## Help shape the next build
 

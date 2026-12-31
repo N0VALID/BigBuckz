@@ -23,7 +23,7 @@ body:
     attributes:
       label: Game version
       description: If you know it, enter the version from the release you installed.
-      placeholder: v0.6.0
+      placeholder: v0.7.0
   - type: dropdown
     id: session
     attributes:

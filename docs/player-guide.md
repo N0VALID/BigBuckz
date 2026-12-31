@@ -1,122 +1,156 @@
 # Big Buckz player guide
 
-[Back to Big Buckz](../README.md) · [Quest controls](#quest-controls) · [Online co-op](#two-players) · [Updates](#installing-updates)
+[Back to Big Buckz](../README.md) · [Quest controls](#quest-controls) · [Online co-op](#online-crew) · [Shop prices](#garage-prices) · [Updates](#installing-updates)
 
-**[Download the Quest playtest](https://github.com/N0VALID/BigBuckz/releases)** · Solo or two players · Meta Quest 2, 3, 3S and Pro
+**[Quest playtest v0.7.0](https://github.com/N0VALID/BigBuckz/releases/tag/v0.7.0)** · Solo or a crew of up to four · Meta Quest 2, 3, 3S and Pro
 
-Point at **Tap to Start** on the garage monitor and squeeze the right trigger. Choose **Play**, then a location and difficulty. Review the goal on the briefing and choose **Start Job**. The clock starts when you arrive. In co-op the host selects the job.
+Point at **Tap to Start** on the garage monitor and squeeze the right trigger. Choose **Play**, pick a map and difficulty, then select **Start Job**. Each location has an 8.6-second preview with a clue. Press either trigger to skip. In co-op, everyone must vote to skip. The job clock starts after the preview.
 
-![Willow Lane job briefing on the garage computer](../garage.png)
+![Four locations on the garage briefing screen](../garage.png)
 
-| Difficulty | Quickstop | Crown Pawn | Willow Lane | Payout | Hits at 100 HP |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Relaxed | 120 s | 105 s | 110 s | 90% | 4 |
-| Standard | 90 s | 75 s | 80 s | 100% | 3 |
-| Expert | 70 s | 55 s | 60 s | 125% | 2 |
-
-## Willow Lane
-
-The bungalow has a front porch, a back garden, a kitchen, a living room, a bedroom and a study. **Stow two different valuables** to unlock the getaway. The six items range from a $48 tape to a $590 ring on Standard. The desk has extra cash. There’s no register or safe.
-
-Use either grip when the in-game prompt appears. Front and back doors roll independently on each visit. Each door stays closed until someone checks it. Any entrance opened by your teammate is open for you too.
-
-| Game interaction | What to expect |
-| --- | --- |
-| Door check | An unlocked door swings open. If it’s locked, try the other door or a window. |
-| Lockpick · $75 | With the pick equipped, hold a grip and follow four horizontal motion cues. A pick has a 24% chance to snap halfway through an attempt. Replace a broken pick at **Gear Shop → Entry**. |
-| Glass cutter · $340 | Hold a grip at either front window and follow four directional cues. The cutter is reusable. |
-| Garden stones · Free | Take one from the front path, release the grip, then hold it again at a window. Breaking glass wakes sleeping residents. |
-
-Each visit to Willow Lane has zero to three adult residents. Each can start asleep or awake. If someone sees the crew inside, a **4.4-second call countdown** appears. The nearby **Hold / Stun** prompt interrupts that person's call. A second witness has a separate countdown. A completed call brings police. A broken pane by itself wakes people without starting the police response.
-
-## Equipment wheel
-
-Tap **A** to open the wheel. Tilt the right stick toward a slot and release the stick to equip it. You can also hold **A**, point the left stick and release **A**, or point the controller at a slot and squeeze the trigger. **B** cancels. The clock keeps running.
-
-| Direction | Selection |
-| --- | --- |
-| Up | Empty hands |
-| Left | Crowbar, switches to the gripping hand |
-| Right | Your current Gear Shop weapon in your right hand |
-
-Every player starts with a basic crowbar. The shop upgrade shortens each pry. Stow any carried loot before opening the wheel. Passive gear works automatically.
+| Difficulty | Quickstop | Crown Pawn | Willow Lane | Glass Court | Payout | Hits at 100 HP |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Relaxed | 120 s | 105 s | 110 s | 100 s | 90% | 4 |
+| Standard | 90 s | 75 s | 80 s | 70 s | 100% | 3 |
+| Expert | 70 s | 55 s | 60 s | 50 s | 125% | 2 |
 
 ## Quest controls
 
 | Control | Action |
 | --- | --- |
 | Left stick | Walk |
-| Right stick | Snap turn or rotate an item in the garage |
-| Either grip | Use an entry prompt, pry, open drawers, save a code, take loot or hold a nearby resident prompt |
-| Release the same grip | Drop one item into the opposite hand’s duffel |
+| Right stick | Snap turn or rotate the garage display |
+| Either grip | Use entry prompts, pry, open drawers, slide the mirror, save a code or take loot |
+| Release the same grip | Stow one item over the opening of the opposite hand’s duffel |
 | Left grip | Hold or release the Quickstop clerk when prompted |
-| Either trigger | Tap a safe keypad button |
-| Right trigger | Select in menus or fire a drawn weapon |
-| A | Open the equipment wheel |
-| B | Cancel the wheel, go back or open the leave confirmation |
+| Either trigger | Skip the preview or tap a safe key |
+| Right trigger | Select a menu item or fire your drawn weapon |
+| A | Open the [equipment wheel](#equipment-wheel) |
+| B | Go back, cancel a purchase, close the wheel or open the leave prompt |
+| Hold the Meta button | Recenter the view |
 
-From the garage home screen, choose **Standby** or press **B** to return to the animated logo. Tap the monitor again whenever you return to the garage, including after a job.
+**A missed drop stays in your hand.** Try again over the bag opening. The green amount counts toward the shared take once you stow the item.
 
-**Keep Playing** or a second press of B closes the confirmation. A solo game pauses while you decide. In co-op the clock keeps running. Choosing **Leave Job** ends the session for both players and forfeits the current payout.
+Press **B** again to keep playing. Solo jobs pause at the leave prompt. In co-op the clock keeps running. **Leave Job** closes the session for the crew and forfeits the current payout.
+
+## Equipment wheel
+
+Tap **A**, tilt the right stick toward a slot, then release the stick. You can also hold **A**, select with the left stick and release **A**, or point at a slot and squeeze the trigger. Stow carried loot first. The clock keeps running.
+
+| Up | Left | Right |
+| --- | --- | --- |
+| Empty hands | Crowbar in the gripping hand | The weapon you equipped in the shop |
+
+## Online crew
+
+Everyone needs v0.7.0 and an internet connection. Choose **Crew → Create Room** and share the 12-character room code privately with up to three friends. They choose **Crew → Enter Code**. Wait for everyone to connect before the host starts a job. You can’t join mid-run.
+
+The host picks the map, difficulty and getaway car. Everyone shares health, time and loot. Each player keeps their own weapon, parts, outfit and intel. You can see teammates carrying items and filling their bags. Each item can be taken once. Everyone must reach the car empty-handed. Each player receives the full payout.
+
+Rooms use the public EMQX test broker. The game encrypts room messages using the invite code. The broker can see connection details and traffic timing. Availability and latency can vary. Solo runs work offline.
 
 ## Quickstop
 
-1. Select **Crowbar** on the wheel. Step behind the checkout and reach toward the register with either controller. Hold that grip and follow the **Press Down** and **Lift Up** prompts three times. Releasing early cancels the pry.
-2. Release the grip after opening the drawer. Take one bill with either hand. The duffel swings up in your other hand. Release over the opening. A missed drop stays in your hand. Money counts only when it lands inside.
-3. Explore the staff office. Search either desk drawer with either hand. The four-digit code can be in the till, in either drawer, on the desktop, on the bulletin board, on the filing cabinet or beside the closing checklist. **You can enter a code you saw without touching the yellow note.** Using a grip on a loose note saves the code for both players.
-4. Point at the safe keypad and use the trigger to enter the code. The fourth digit submits it. The arrow erases one digit and C clears the entry. Move the cash into the bag.
-5. Once one register bill is stowed, you can leave in the red car. The office is optional.
+**Stow one register bill.** Choose the crowbar on the wheel, reach toward the register from behind the counter and hold either grip. Follow **Press Down** and **Lift Up** three times. Release after opening the drawer and take one bill at a time.
 
-The clerk raises both hands on seeing a drawn weapon. Select **Hands** and hold the left grip when the clerk prompt appears. Officers facing the player holding the clerk stop dealing damage while the player looks toward them. Turning away ends that protection.
+The clerk raises both hands on seeing a drawn weapon. Select **Hands** and hold the left grip at the clerk prompt. Officers hold fire while you face them and hold the clerk. Turning away ends that protection.
+
+**Optional office safe.** The code can be in the till, either desk drawer, on the desktop, bulletin board, filing cabinet or closing checklist. Enter the four digits as soon as you see them. Gripping a loose note saves the code for the crew. The fourth digit submits it, the arrow erases one digit and **C** clears the entry.
 
 ## Crown Pawn
 
-The showroom has staggered display islands, record bins and a separate staff area. Both shop keypads accept a visible code without a note pickup. Two armed clerks watch the cases. They react if they see a drawn weapon or theft. The register stays guarded until both clerks are down. Stowing any one display item unlocks the getaway, so you can finish without the till.
+**Stow one display item or one register bill.** Two clerks react if they see theft or a drawn weapon. The till stays guarded while either clerk is active. The office safe uses the same keypad as Quickstop.
 
-Point at a collectible or exposed cash to see the green price, including bonuses. At Standard difficulty the mixtape pays $8, pocket game $35, headphones $45, film camera $125, gold watch $260 and ruby ring $500. Your teammate sees what you carry and which displays are empty.
+Point at an item to see its green price including bonuses. On Standard, the mixtape pays $8, pocket game $35, headphones $45, film camera $125, gold watch $260 and ruby ring $500.
+
+## Willow Lane
+
+**Stow two different valuables.** Six collectibles are scattered through the bungalow, from a $48 first press tape to a $590 ruby ring on Standard. The desk holds extra cash. There’s no register or safe.
+
+## Glass Court
+
+**Stow three different valuables.** The rooms wrap around a glass courtyard. Look for sunglasses, a camera, a hi-fi player, a watch, a folding drone and a brass sculpture. Standard values range from $120 to $680.
+
+Watch the camera detection meter. It fills in about **1.35 seconds** of continuous exposure and falls when you leave view. A full meter wakes sleeping residents and can start one call. A camera in an empty house gets no answer. **Camera Hack** shows the detection areas in red only for the player who equipped it.
+
+**Optional bedroom safe.** Look for the four-digit code on the study desk or in either drawer. Hold either grip at the main bedroom mirror to slide it aside. Enter the code on the black safe. You can use the digits without picking up the note. The safe holds five to nine $90 bundles on Standard.
+
+## House jobs
+
+Both homes have **zero to three residents**. Any can start asleep. Neither house has an outdoor patrol. A resident who sees the crew can start a **10-second call**. Witnesses have separate timers. A completed call brings police.
+
+To stun a resident, equip the **Stun Gun** under **Gear Shop → Weapons**, select the weapon on the wheel and use the right trigger. A grip alone won’t stun anyone. Other weapons can kill residents. A stunned or downed resident stops calling.
+
+| Entry prompt | What to do |
+| --- | --- |
+| Door check | Hold either grip. The front and back doors roll separately each visit. Openings are shared by the crew. |
+| Lockpick | Follow four horizontal motion cues. A pick has a 24% chance to break halfway through. Buy a replacement in the garage. |
+| Glass cutter | Hold a grip and trace the circle on the window in either direction. The cutter is reusable. |
+| Garden stone | Grip a stone by the path, release, then hold a grip again at a window. Broken glass wakes sleepers. |
 
 ## Police response
 
-Being spotted by the patrol, running out of time or a completed resident call brings backup. The initial patroller can be taken out of play before detection. Collecting loot and alerting the pawn clerks do not call police. When **Police Alerted** appears, the siren builds as two cars approach. Officers open the doors, step out and join the pursuit after eight seconds.
+Defeated enemies have a brief blood effect. Stun hits have none. Turn it off for your headset in **Settings → Blood Effects**.
 
-Officers try to arrest a crew that has not fought back. A nearby officer starts a 2.6-second arrest countdown. The meter falls when you move away. Gunfire can drop a crew at full health in three hits on Standard. **BUSTED** and **YOU DIED** each have a separate report. Choose **Return to Garage** when ready.
+Quickstop and Crown Pawn have a patrol that starts in different places. A patrol sighting, an expired timer or a completed call brings police. Taking loot alone never triggers the response. When **Police Alerted** appears, a siren builds as two cars approach. Officers join the pursuit after eight seconds.
+
+If the crew hasn’t fought back, a nearby officer can start a 2.6-second arrest countdown. The meter falls as you move away. **BUSTED** and **YOU DIED** each lead to a report. Failed runs pay nothing.
 
 ## The getaway
 
-The job marker appears over the red car after the required loot is in the bag. Both players must reach the car with empty hands. The getaway scene uses a stationary viewpoint as the crew gets in and drives off. Your report shows time, alarm status, items stowed and payout.
+Once you meet the objective, follow the marker to the car. Stow every carried item and gather the crew. The getaway scene shows the crew boarding and the car turning onto the road.
 
-Earn Bronze for escaping, Silver for also avoiding an alarm or reaching the target, and Gold for doing both. Targets are $350 at Quickstop, $650 at Crown Pawn and $850 at Willow Lane. Your best grade for each location appears on its briefing card.
+**Five stars** require an escape, no alarm, the cash target, Expert difficulty and the map’s bonus objective. Each earns one star on a successful run. Your best rating appears on the briefing card.
+
+| Map | Cash target | Bonus objective |
+| --- | ---: | --- |
+| Quickstop | $350 | Stow every bill from the office safe |
+| Crown Pawn | $650 | Stow every bill from the office safe |
+| Willow Lane | $850 | Stow all six valuables |
+| Glass Court | $1,350 | Stow every bill from the bedroom safe |
 
 ## Garage prices
 
-Choose **Gear Shop** to inspect weapons, tools and attachments or **Outfit** to mix six jackets, four lens colors and four glove finishes. **Settings** controls menu jazz, effects, snap turn angle and vibration. The music continues across menu pages and fades when the job begins. A new profile starts with **$180** and a compact pistol. On Standard the register pays $170. Each desk drawer holds $25. The safe rolls four to nine $60 bundles. A full Quickstop run pays $460–$760, or $552–$912 with the large duffel. A failed run pays nothing. The balance, purchases, outfit and equipped gear save on the headset.
+A new profile starts with **$180**, a compact pistol and a basic crowbar. Choose **Gear Shop**. Tap an item’s name or box for details. **Inspect** rotates the display. **Buy** shows the item, price and remaining balance. Choose **Confirm** to pay or **Cancel** to go back. Progress saves on the headset.
 
-| Equipment | Price | Effect |
+Equip a weapon before opening **Parts**. Each part belongs to that weapon. You can remove it and refit it for free. Switching weapons restores each weapon’s saved parts. Buying the same part for another weapon costs the full price.
+
+| Weapons | Price | Tools | Price |
+| --- | ---: | --- | ---: |
+| Compact pistol | Included | Crowbar upgrade | $180 |
+| Stun gun | $950 | Police radio, +20 s | $640 |
+| Pulse SMG | $1,450 | Grip pads, 30% shorter pickups | $670 |
+| Comet | $2,300 | Runners, 12% faster | $780 |
+| Kestrel | $3,200 | First aid kit, +50 crew HP | $1,100 |
+| Viper rifle | $4,800 | Lined vest, +25 crew HP | $1,650 |
+| M4 carbine | $6,400 | Large duffel, +20% payout | $2,600 |
+| Light machine gun | $9,800 | Lockpick | $75 |
+| Minigun, five stars at Glass Court required | $45,000 | Glass cutter | $340 |
+
+| Part | Price | Effect |
 | --- | ---: | --- |
-| Compact pistol | Included | Standard sidearm |
-| Pulse SMG | $400 | Rapid fire |
-| Comet | $600 | Heavy impact, slower recovery |
-| Kestrel | $850 | Heavy impact, faster recovery |
-| M4 carbine | $1,250 | Fast fire with balanced impact |
-| Light machine gun | $1,950 | Sustained fire with heavy impact |
-| Lined vest | $650 | Adds 25 crew HP |
-| Grip pads | $220 | Cuts pickup time by 30% |
-| Police radio | $140 | Adds 20 seconds |
-| Crowbar | $180 | Halves the minimum pry time from 2.5 to 1.25 seconds |
-| Runners | $280 | Move 12% faster |
-| First aid kit | $320 | Adds 50 crew HP |
-| Large duffel | $480 | Adds 20% to the payout |
-| Beam lamp | $90 | Illuminates the area in front of you |
-| Echo sight | $180 | Expands aim assist by 30% |
-| Flux cell | $260 | Reduces shot recovery time by 15% |
+| Beam lamp | $90 | Lights the area ahead |
+| Echo sight | $580 | Expands aim assist by 30% |
+| Flux cell | $850 | Reduces shot recovery time by 15% |
+| Stabilizer | $900 | Halves visible kick |
+| Impact core | $1,800 | Adds one impact point, unavailable on the stun gun |
 
-Choose a weapon, then open **Attachments**. Each attachment is a one-time purchase. Fit or remove it separately on each weapon. You can use all three together.
+**Intel** upgrades build on each other. Buy them in order. Camera Hack is a separate purchase.
 
-## Two players
+| Intel | Price | Benefit |
+| --- | ---: | --- |
+| Camera Hack | $5,300 | Glass Court camera coverage |
+| I | $1,800 | Total available take in the preview |
+| II | $6,400 | Character markers through walls within 3.25 m |
+| III | $14,500 | 6.5 m range |
+| IV | $32,000 | 11 m range |
+| V | $100,000 | Map-wide range |
 
-Both players need the same version. This guide covers v0.6.0. Choose **Crew → Create Room** and give the 12-character code to one friend. They choose **Crew → Enter Code**. The host starts the job after both players connect. You share crew health, the timer and loot. Each player keeps their own weapon and attachments. You can see one another’s arm movements, gloves, bundles and bags. Each item can only be picked up once. Both must reach the car and both receive the full payout.
+**Cars** include the Corsa V12 ($17,500), Atlas 4x4 ($24,600) and Sterling GT ($38,000). Unequip a car to use the default vehicle.
 
-Rooms use the public EMQX test broker. The game encrypts room messages using the invite code. The broker can see connection details and traffic timing. Availability and latency can vary. Solo runs work offline.
+**Outfit** offers six jackets, four lens colors and four glove finishes. Choose **Accessories** for glasses ($560) or a ski mask ($1,450). The mask and dynamite ($9,500) are planned requirements for a future bank job. Dynamite and the grapple rope ($3,900) have no use on the four current maps.
+
+**Settings** controls menu music, effects, snap turn angle and vibration. Music continues across menu pages and fades at the start of the job.
 
 ## Installing updates
 
