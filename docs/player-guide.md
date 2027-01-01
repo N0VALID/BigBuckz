@@ -2,19 +2,21 @@
 
 [Back to Big Buckz](../README.md) · [Quest controls](#quest-controls) · [Online co-op](#online-crew) · [Shop prices](#garage-prices) · [Updates](#installing-updates)
 
-**[Quest playtest v0.8.0](https://github.com/N0VALID/BigBuckz/releases/tag/v0.8.0)** · Solo or a crew of up to four · Meta Quest 2, 3, 3S and Pro
+**[Quest playtest v0.9.0](https://github.com/N0VALID/BigBuckz/releases/tag/v0.9.0)** · Solo or a crew of up to four · Meta Quest 2, 3, 3S and Pro
 
 Point at **Tap to Start** on the garage monitor and squeeze the right trigger. Choose **Play**, pick a map and difficulty, then select **Start Job**. Each location has an 8.6-second preview with a clue. Press either trigger to skip. In co-op, everyone must vote to skip. The job clock starts after the preview.
 
 ![Five locations on the garage briefing screen](../garage.png)
 
-| Difficulty | Quickstop | Crown Pawn | Willow Lane | Glass Court | Mercer Bank | Payout | Hits at 100 HP |
+| Difficulty | Quickstop | Crown Pawn | Willow Lane | Glass Court | Mercer Bank | Payout | Gun hits at 100 HP |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Relaxed | 120 s | 105 s | 110 s | 100 s | 105 s | 90% | 4 |
 | Standard | 90 s | 75 s | 80 s | 70 s | 75 s | 100% | 3 |
 | Expert | 70 s | 55 s | 60 s | 50 s | 55 s | 125% | 2 |
 
 Quickstop, Crown Pawn, Willow Lane and Glass Court each have four floor plans. The game picks a different one when you revisit a location. In co-op the host’s choice applies to everyone. Look for the staff entrance and aisle ends in the shops. In the houses, watch for a different route to the study or bedroom. Mercer Bank keeps its own fixed layout.
+
+**Each run draws a fresh set of bonus finds.** Quickstop, Crown Pawn and Willow Lane each have two. Glass Court and Mercer Bank each have four. The host rolls the items and their prices for the whole crew. Look for a card wallet, folding phone, studio recorder, vintage pen set, jade pendant, collector coin, silver lighter or sports earphones. The green price includes your difficulty and gear bonuses.
 
 ## Quest controls
 
@@ -34,23 +36,23 @@ Quickstop, Crown Pawn, Willow Lane and Glass Court each have four floor plans. T
 | B | Go back, cancel a purchase, close the wheel or open the leave prompt |
 | Hold the Meta button | Recenter the view |
 
-**A missed drop stays in your hand.** Try again over the bag opening. The green amount counts toward the shared take once you stow the item.
+**Watch the rim of the duffel.** The bag follows your free hand. Move the item over the opening until the rim lights green and the controller holding the item gives a short buzz if vibration is on. Release that grip when the prompt says **Release Left Grip** or **Release Right Grip**. If you miss, the item stays in your hand. Only a successful drop adds to the shared take.
 
-Press **B** again to keep playing. Solo jobs pause at the leave prompt. In co-op the clock keeps running. **Leave Job** closes the session for the crew and forfeits the current payout.
+At the leave prompt, press **B** again to keep playing. Solo jobs pause at the leave prompt. In co-op the clock keeps running. **Leave Job** closes the session for the crew and forfeits the current payout.
 
 ## Equipment wheel
 
 Hold **A**, move either hand a few centimetres toward your choice and release **A**. The gesture starts wherever your hand was when you opened the wheel. A small turn of the wrist works too. To use a stick, tap **A**, tilt either stick and let it spring back to center. You can also point and squeeze the trigger. Stow carried loot first. The clock keeps running.
 
-| Up | Left | Right |
-| --- | --- | --- |
-| Empty hands | Crowbar in the gripping hand | The weapon you equipped in the shop |
+| Up | Left | Right | Down |
+| --- | --- | --- | --- |
+| Empty hands | Crowbar | Equipped weapon | Glass cutter, when equipped on a house job |
 
 ![The equipment wheel with the hip slot highlighted](media/equipment-wheel.jpg)
 
 ## Online crew
 
-Everyone needs v0.8.0 and an internet connection. Choose **Crew → Create Room** and share the 12-character room code privately with up to three friends. They choose **Crew → Enter Code**. Wait for everyone to connect before the host starts a job. You can’t join mid-run.
+Everyone needs v0.9.0 and an internet connection. Choose **Crew → Create Room** and share the 12-character room code privately with up to three friends. They choose **Crew → Enter Code**. Wait for everyone to connect before the host starts a job. You can’t join mid-run.
 
 The host picks the map, difficulty and getaway car. Everyone shares health, time and loot. Each player keeps their own weapon, parts, outfit and intel. You can see teammates carrying items and filling their bags. Each item can be taken once. Everyone must reach the car empty-handed. Each player receives the full payout.
 
@@ -60,25 +62,25 @@ Rooms use the public EMQX test broker. The game encrypts room messages using the
 
 **Stow one register bill.** Choose the crowbar on the wheel, reach toward the register from behind the counter and hold either grip. Follow **Press Down** and **Lift Up** three times. Release after opening the drawer and take one bill at a time.
 
-The clerk raises both hands on seeing a drawn weapon. Select **Hands** and hold the left grip at the clerk prompt. Officers hold fire while you face them and hold the clerk. Turning away ends that protection.
+The clerk usually raises both hands on seeing a drawn weapon. Sometimes the clerk fights back instead. If the clerk prompt appears, select **Hands** and hold the left grip to use it. The two bonus finds add to the payout. You still need a bill from the till.
 
 **Optional office safe.** The code can be in the till, either desk drawer, on the desktop, bulletin board, filing cabinet or closing checklist. Enter the four digits as soon as you see them. Gripping a loose note saves the code for the crew. The fourth digit submits it, the arrow erases one digit and **C** clears the entry.
 
 ## Crown Pawn
 
-**Stow one display item or one register bill.** Two clerks react if they see theft or a drawn weapon. The till stays guarded while either clerk is active. The office safe uses the same keypad as Quickstop.
+**Stow one valuable or one register bill.** A bonus find counts. Two clerks react if they see theft or a drawn weapon. Most have pistols, but a clerk with a bat can step out from behind the counter. The till stays guarded while either clerk is active. The office safe uses the same keypad as Quickstop.
 
 Point at an item to see its green price including bonuses. On Standard, the mixtape pays $8, pocket game $35, headphones $45, film camera $125, gold watch $260 and ruby ring $500.
 
 ## Willow Lane
 
-**Stow two different valuables.** Six collectibles are scattered through the bungalow, from a $48 first press tape to a $590 ruby ring on Standard. The desk holds extra cash. There’s no register or safe.
+**Stow two different valuables.** Choose from six regular items and two bonus finds. For the five-star objective, collect the first press tape, film camera, headphones, gold watch, pocket game and ruby ring. The desk holds extra cash. There’s no register or safe.
 
 ## Glass Court
 
-**Stow three different valuables.** The rooms wrap around a glass courtyard. Look for sunglasses, a camera, a hi-fi player, a watch, a folding drone and a brass sculpture. Standard values range from $120 to $680.
+**Stow three different valuables.** The six regular items around the courtyard range from $120 sunglasses to a $680 watch on Standard. Two new wings add a record collection, a dining nook, a billiard table and four bonus finds. Any combination of three valuables counts.
 
-With **Camera Hack**, the red sweep on the floor shows where a camera can see. It moves with the lens and stops at walls. Only the player with the upgrade sees it. Watch the camera detection meter. It fills in about **1.35 seconds** of continuous exposure and falls when you leave view. A full meter wakes sleeping residents and can start one call. A camera in an empty house gets no answer. **Camera Hack** shows the detection areas in red only for the player who equipped it.
+Five cameras cover the house. With **Camera Hack**, the red sweep on the floor shows where each camera can see. It moves with the lens and stops at walls. Only the player with the upgrade sees it. Watch the camera detection meter. It fills in about **1.35 seconds** of continuous exposure and falls when you leave view. A full meter wakes sleeping residents and can start one call. A camera in an empty house gets no answer.
 
 ![A camera sweep stops at the courtyard wall](media/camera-sweep.webp)
 
@@ -86,7 +88,7 @@ With **Camera Hack**, the red sweep on the floor shows where a camera can see. I
 
 ## House jobs
 
-Both homes have **zero to three residents**. Any can start asleep. Neither house has an outdoor patrol. A resident who sees the crew can start a **10-second call**. Witnesses have separate timers. A completed call brings police.
+Both homes have **zero to three residents**. Any can start asleep. Neither house has an outdoor patrol. A resident who sees the crew can start a **10-second call**. Witnesses have separate timers. A completed call brings police. Some residents fight back instead. They may already have a knife or run to a cabinet for a pistol.
 
 To stun a resident, equip the **Stun Gun** under **Gear Shop → Weapons**, draw it from a hip or the wheel and use the trigger on the drawing hand. A grip alone won’t stun anyone. Other weapons can kill residents. A stunned or downed resident stops calling.
 
@@ -94,23 +96,27 @@ To stun a resident, equip the **Stun Gun** under **Gear Shop → Weapons**, draw
 | --- | --- |
 | Door check | Hold either grip. The front and back doors roll separately each visit. Openings are shared by the crew. |
 | Lockpick | Follow four horizontal motion cues. A pick has a 24% chance to break halfway through. Buy a replacement in the garage. |
-| Glass cutter | Hold a grip and trace the circle on the window in either direction. The cutter is reusable. |
+| Glass cutter | Equip it in **Gear Shop → Entry** before the job. Open the wheel with **A** and choose **Cutter** at the bottom. Hold either grip and trace the ring in either direction. The cutter is reusable. |
 | Garden stone | Grip a stone by the path, release, then hold a grip again at a window. Broken glass wakes sleepers. |
 
 ## Mercer Bank
 
-**Stow two items from inside the vault.** The two teller envelopes add $110 and $190 on Standard. They count toward the take, but the car marker stays off until two vault items are in the bag.
+**Stow two items from inside the vault.** The two teller envelopes and four bonus finds in Operations and Advisory add to your payout. Only the four items behind the vault door count toward the getaway.
 
-- The job screen checks for a **ski mask** ($1,450 per player) and **dynamite** ($9,500 once for the crew). Anyone can supply the shared unlock. The bank fits the mask automatically and both purchases last across runs.
-- With empty hands, reach toward the center of the vault door. Hold either grip until one light comes on, release and repeat for all three lights. A teammate can take over between lights.
+**Watch the alerts.** One guard patrols outside and another walks the lobby. Five cameras cover the branch. A drawn weapon, handling loot or entering the restricted area can raise suspicion. Once the third vault light comes on, cameras flag anyone they see. A full camera or guard meter alerts police directly.
+
+**Each teller has a separate alarm button.** When a teller recovers, a countdown shows how long until they press it. Nearby shots can reset the fear timer for tellers in view. Stun shots don’t reset it. On Expert, tellers recover faster. Once the alarm sounds, some staff may fight back.
+
+- The job screen checks for a **ski mask** ($35 per player) and **dynamite** ($9,500 once for the crew). Anyone can supply the shared unlock. The bank fits the mask automatically and both purchases last across runs.
+- Choose **Hands** on the wheel and reach toward the pulsing amber outline on the vault door. Hold either grip until one light comes on, release and repeat for all three lights. A teammate can take over between lights.
 - The third light caps the remaining clock at **44 / 34 / 26 seconds** on Relaxed / Standard / Expert. A police radio adds 20 seconds to this limit. The door takes about three seconds to roll clear.
-- The cash bundle pays $640, the bond folio $830, the pocket watch $1,100 and the gold $1,450 on Standard. All six items are worth **$4,320** before gear bonuses.
+- The cash bundle pays $640, the bond folio $830, the pocket watch $1,100 and the gold $1,450 on Standard. The two teller envelopes pay $110 and $190. These six items total **$4,320** before gear bonuses, plus whatever you find in the side rooms.
 
 ## Police response
 
 Defeated enemies have a brief blood effect. Stun hits have none. Turn it off for your headset in **Settings → Blood Effects**.
 
-Quickstop and Crown Pawn have a patrol that starts in different places. A patrol sighting, an expired timer or a completed call brings police. Taking loot alone never triggers the response. When **Police Alerted** appears, a siren builds as two cars approach. Officers join the pursuit after eight seconds.
+Quickstop, Crown Pawn and Mercer Bank have outdoor patrols. A patrol sighting, an expired timer, a completed call or a bank alarm brings police. The amount in your duffel never triggers an alert. When **Police Alerted** appears, a siren builds as two cars approach. Officers join the pursuit after eight seconds.
 
 If the crew hasn’t fought back, a nearby officer can start a 2.6-second arrest countdown. The meter falls as you move away. **BUSTED** and **YOU DIED** each lead to a report. Failed runs pay nothing.
 
@@ -124,13 +130,17 @@ Once you meet the objective, follow the marker to the car. Stow every carried it
 | --- | ---: | --- |
 | Quickstop | $350 | Stow every bill from the office safe |
 | Crown Pawn | $650 | Stow every bill from the office safe |
-| Willow Lane | $850 | Stow all six valuables |
+| Willow Lane | $850 | Stow all six regular valuables |
 | Glass Court | $1,350 | Stow every bill from the bedroom safe |
 | Mercer Bank | $3,350 | Stow all four vault items |
 
 ## Garage prices
 
-A new profile starts with **$180**, a compact pistol and a basic crowbar. Choose **Gear Shop**. Tap an item’s name or box for details. **Inspect** rotates the display. **Buy** shows the item, price and remaining balance. Choose **Confirm** to pay or **Cancel** to go back. Progress saves on the headset.
+![Two-column gear list and the inspection turntable](media/gear-shop.png)
+
+A new profile starts with **$180**, a compact pistol and a **free basic crowbar**. The optional $180 **Crowbar Upgrade** halves the crew’s pry time when equipped.
+
+On the larger monitor, open **Gear Shop** and choose a category on the left. Tap an item’s tile for details. **Inspect** rotates the display. **Buy** shows the item, price and remaining balance. Choose **Confirm** to pay or **Cancel** to go back. Progress saves on the headset.
 
 Equip a weapon before opening **Parts**. Each part belongs to that weapon. You can remove it and refit it for free. Switching weapons restores each weapon’s saved parts. Buying the same part for another weapon costs the full price.
 
@@ -158,7 +168,7 @@ Equip a weapon before opening **Parts**. Each part belongs to that weapon. You c
 
 | Intel | Price | Benefit |
 | --- | ---: | --- |
-| Camera Hack | $5,300 | Glass Court camera coverage |
+| Camera Hack | $5,300 | Camera coverage at Glass Court and Mercer Bank |
 | I | $1,800 | Total available take in the preview |
 | II | $6,400 | Character markers through walls within 3.25 m |
 | III | $14,500 | 6.5 m range |
@@ -167,9 +177,9 @@ Equip a weapon before opening **Parts**. Each part belongs to that weapon. You c
 
 **Cars** include the Corsa V12 ($17,500), Atlas 4x4 ($24,600) and Sterling GT ($38,000). Unequip a car to use the default vehicle.
 
-**Outfit** offers six jackets, four lens colors and four glove finishes. Choose **Accessories** for glasses ($560) or a ski mask ($1,450). Find dynamite ($9,500) in **Entry** for [Mercer Bank](#mercer-bank). The grapple rope ($3,900) is reserved for a future job.
+**Outfit** offers six jackets, four lens colors and four glove finishes. Choose **Accessories** for glasses ($560) or a ski mask ($35). Find dynamite ($9,500) in **Entry** for [Mercer Bank](#mercer-bank). The grapple rope ($3,900) is reserved for a future job.
 
-**Settings** controls menu music, effects, snap turn angle and vibration. Music continues across menu pages and fades at the start of the job.
+Use **Settings** to adjust menu music, sound effects, blood effects, snap turn angle and vibration. Music continues across menu pages and fades at the start of the job.
 
 ## Installing updates
 
