@@ -23,15 +23,19 @@ body:
     attributes:
       label: Game version
       description: If you know it, enter the version from the release you installed.
-      placeholder: v0.9.0
+      placeholder: v0.10.0
   - type: dropdown
     id: session
     attributes:
       label: How were you playing?
       options:
-        - Solo
-        - Co-op host
-        - Co-op guest
+        - Harbor City · Solo
+        - Harbor City · Public Server
+        - Harbor City · Private host
+        - Harbor City · Private guest
+        - Timed heist · Solo
+        - Timed heist · Crew host
+        - Timed heist · Crew guest
         - Before joining a game
         - Other or unsure
     validations:
@@ -40,7 +44,7 @@ body:
     id: steps
     attributes:
       label: What did you do just before the problem?
-      description: Include the map or menu, the controls you used and how often it happens.
+      description: Include the job, store or menu, the controls you used and how often it happens.
       placeholder: On Willow Lane, I opened a desk drawer with my left grip, then tried to take a bill with my right hand.
     validations:
       required: true
@@ -48,6 +52,6 @@ body:
     id: result
     attributes:
       label: What happened and what did you expect?
-      description: If you were in co-op, mention any difference between what each player saw.
+      description: If you played online, include the player count and any differences between what players saw.
     validations:
       required: true

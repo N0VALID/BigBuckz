@@ -11,9 +11,11 @@ body:
     attributes:
       label: What is your feedback about?
       options:
-        - Maps and objectives
-        - VR controls and comfort
-        - Co-op
+        - Harbor City stores, jobs and police
+        - Driving and navigation
+        - Timed heists and objectives
+        - VR controls, holsters and comfort
+        - Matchmaking and online play
         - Gear, outfits and the garage
         - Difficulty and rewards
         - Graphics, animation and sound
@@ -32,4 +34,4 @@ body:
     id: context
     attributes:
       label: Any details about your playtest?
-      description: Include your headset, the map, the difficulty or whether you played with a friend if it helps explain your feedback.
+      description: Details like your headset, game version, location, difficulty and room type can help.
